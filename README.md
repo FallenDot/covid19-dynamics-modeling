@@ -17,8 +17,6 @@ The project includes:
 - nonlinear least-squares parameter estimation with multiple starting points
 - scenario simulations for transmission and vaccination conditions
 
-The full written analysis is included in [`report.pdf`](report.pdf).
-
 ## Data
 
 The analysis uses the **Our World in Data COVID-19 dataset**, filtered to Israel.
@@ -62,7 +60,7 @@ Reported results in the project include:
 - **2021 regression:** R² = **0.897**
 - In the 2021 model, the fully vaccinated rate had a negative coefficient with weekly deaths after accounting for the other included variables.
 
-These results are interpreted in the accompanying report within the scope of the project's observational analysis.
+These results are observational and do not establish causation.
 
 ## SIRD and SIVRD Models
 
@@ -110,7 +108,6 @@ The scenarios compare changes in modeled peak infections and total deaths under 
 covid19-dynamics-modeling/
 ├── README.md
 ├── covid19_dynamics_modeling.py
-├── report.pdf
 ├── requirements.txt
 └── .gitignore
 ```
